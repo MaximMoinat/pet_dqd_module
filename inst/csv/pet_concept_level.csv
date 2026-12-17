@@ -1,0 +1,2 @@
+cdmTableName,cdmFieldName,checkName,Threshold,checkParameter,checkParameter_conceptId,checkParameter_conceptName,checkParameter_unitConceptId,checkParameter_unitConceptName,Notes
+pregnancy,pregnancy_outcome,plausibleGenderUseDescendants,5,Female,4088927,"Complication of pregnancy, childbirth and/or puerperium",,,
