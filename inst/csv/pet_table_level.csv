@@ -2,5 +2,3 @@ cdmTableName,checkName,Threshold,Notes
 pregnancy,isRequired,0,
 pregnancy,measurePersonCompleteness,100,
 infant,measurePersonCompleteness,100,
-pregnancy,noAdditionalField,0,
-infant,noAdditionalField,0,

@@ -6,7 +6,7 @@ Parameters used in this template:
 cdmDatabaseSchema = @cdmDatabaseSchema
 cdmTableName = @cdmTableName
 cdmFieldName = @cdmFieldName
-plausibleConceptId = @plausibleConceptIds
+plausibleConceptIds = @plausibleConcept
 **********/
 
 SELECT 
@@ -28,7 +28,7 @@ FROM
     WHERE cdmTable.@cdmFieldName IS NOT NULL
       AND cdmTable.@cdmFieldName != 0
       AND cdmTable.@cdmFieldName NOT IN (
-        @checkParameter
+        @plausibleConcept
       )
     /*violatedRowsEnd*/
   ) violated_rows

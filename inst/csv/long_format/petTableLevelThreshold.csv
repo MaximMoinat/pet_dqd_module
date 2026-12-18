@@ -1,0 +1,3 @@
+cdmTableName,schema,isRequired,measurePersonCompleteness,noAdditionalField,isRequiredThreshold,measurePersonCompletenessThreshold,noAdditionalFieldThreshold,isRequiredNotes,measurePersonCompletenessNotes,noAdditionalFieldNotes
+pregnancy,CDM,Yes,Yes,Yes,0,100,0,,,
+infant,CDM,,Yes,Yes,,100,0,,,

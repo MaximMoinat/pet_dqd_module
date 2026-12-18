@@ -25,9 +25,9 @@ FROM (
     /*violatedRowsBegin*/
     SELECT *
     FROM @cdmDatabaseSchema.@cdmTableName AS cdmTable
-    LEFT JOIN @cdmDatabaseSchema.@checkParameter_TableName AS fkTable
-      ON cdmTable.@cdmFieldName = fkTable.@checkParameter_FieldName
-    WHERE fkTable.@checkParameter_FieldName IS NULL 
+    LEFT JOIN @cdmDatabaseSchema.@fkTableName AS fkTable
+      ON cdmTable.@cdmFieldName = fkTable.@fkFieldName
+    WHERE fkTable.@fkFieldName IS NULL 
       AND cdmTable.@cdmFieldName IS NOT NULL
     /*violatedRowsEnd*/
   ) violated_rows

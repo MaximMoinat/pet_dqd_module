@@ -1,0 +1,2 @@
+cdmTableName,databaseSchema,cdmFieldName,plausibleGenderUseDescendants,plausibleGenderUseDescendantsThreshold,plausibleGenderUseDescendantsNotes,conceptId,conceptName
+pregnancy,CDM,pregnancy_outcome,Female,5,,4088927,"Complication of pregnancy, childbirth and/or puerperium"

@@ -1,4 +1,3 @@
 checkLevel,checkName,checkDescription,kahnContext,kahnCategory,kahnSubcategory,sqlFile,evaluationFilter,severity
-FIELD,plausibleConcept,The number and percent of records with a concept_id not in @checkParameter,Verification,Conformance,Value,field_plausible_concept.sql,,convention
-FIELD,isForeignKey,The number and percent of records that have a value in the @cdmFieldName field in the @cdmTableName table that does not exist in the @checkParameter_TableName table.,Verification,Conformance,Relational,field_is_foreign_key.sql,,fatal
-TABLE,noAdditionalField,A yes or no value if @cdmTableName contains one or more additional fields,Verification,Conformance,Value,custom,,convention
+FIELD,plausibleConcept,The number and percent of records with a concept_id not in @checkParameter,Verification,Conformance,Value,field_plausible_concept.sql,plausibleConcept != "",convention
+FIELD,isForeignKey,The number and percent of records that have a value in the @cdmFieldName field in the @cdmTableName table that does not exist in the @checkParameter_TableName table.,Verification,Conformance,Relational,field_is_foreign_key2.sql,isForeignKey == "Yes",fatal
